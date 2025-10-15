@@ -1,0 +1,248 @@
+body{
+  scroll-behavior: smooth;
+  transition: 1s;
+}
+.navbar {
+  background-color: #f5f3ff;
+  border-bottom: 1px solid #ddd6ff;
+}
+.icon {
+  background-color: #7f22fe;
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  color: white;
+}
+.line {
+  position: relative;
+  display: inline-block;
+}
+.line a {
+  color: black;
+}
+.line::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #7f22fe;
+  transition: width 0.5s ease;
+}
+.line:hover::after {
+  width: 100%;
+}
+.navbar div ul li a:hover {
+  color: #7f22fe;
+  transition: 0.5s;
+}
+.navbar .nav-link.active {
+  color: #7f22fe;
+  border-bottom: 2px solid #7f22fe;
+}
+.img {
+  border: 2px solid #e0e3e7;
+  border-radius: 25px;
+}
+.img img {
+  border-radius: 40px;
+}
+.d-1 {
+  background-color: #a684ff;
+  padding: 1px 8px;
+  border-radius: 20px;
+  color: white;
+  font-weight: bold;
+}
+.d-2 {
+  background-color: #ffe2e2;
+  padding: 2px 5px;
+  border-radius: 20px;
+  color: #e7000b;
+  font-weight: bold;
+}
+.d-3 {
+  background-color: #7f22fe;
+  border: none;
+  border-radius: 30px;
+}
+.d-4 {
+  border: 2px solid #e0e3e7;
+  background-color: white;
+  border-radius: 30px;
+}
+.sec-2 {
+  background-color: #f7f5ff;
+}
+.table-wrapper {
+  overflow-x: auto; 
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch; 
+  background-color: white;
+  border: 2px solid #ddd6ff;
+  border-radius: 20px;
+}
+.table-wrapper table {
+  min-width: 800px; 
+  width: 100%;
+  border-collapse: collapse;
+}
+.d-5 {
+  background-color: #8e51ff;
+  display: inline;
+  padding: 10px;
+  color: white;
+  border-radius: 20px;
+  font-weight: bold;
+}
+.d-6,
+.d-7,
+.d-8 {
+  background-color: #ede9fe;
+}
+.d-6 {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+.d-8 {
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+table tfoot tr {
+  border-bottom: none !important;
+}
+.d-9 {
+  padding: 20px;
+  background-color: white;
+  border-radius: 15px;
+  border: 2px solid #ede9fe;
+}
+.sec-3 {
+  position: relative;
+}
+.d-10 {
+  height: fit-content;
+  /* to make div fixex at height 20px from top till it reaches to end of its section */
+  /* position: sticky; */
+  /* top: 20px;  */
+  /* align-self: flex-start;  */
+  /* z-index: 2; */
+}
+.d-10,
+.div-16 {
+  border: 2px solid #e5e7eb;
+  border-radius: 20px;
+}
+.d-15,
+.d-11,
+.d-12,
+.d-13,
+.d-14 {
+  width: 200px;
+  height: 13px;
+  border-radius: 15px;
+  background-color: #e5e7eb;
+  overflow: hidden;
+}
+.fill,
+.fill-1,
+.fill-2,
+.fill-3,
+.fill-4 {
+  background-color: #fdc700;
+  border-radius: 15px;
+  height: 100%;
+}
+.fill {
+  width: 78%;
+}
+.fill-1 {
+  width: 15%;
+}
+.fill-2 {
+  width: 5%;
+}
+.fill-3 {
+  width: 1.5%;
+}
+.fill-4 {
+  width: 0.5%;
+}
+.img-div-16 {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid #8e51ff;
+}
+.d-17 {
+  padding: 8px 8px;
+  color: #8e51ff;
+  background-color: #ede9fe;
+  border-radius: 30px;
+}
+.d-18 button,
+.b1 {
+  background-color: #7f22fe;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  transition: 0.1s;
+}
+.d-18 button:hover {
+  border: 2px solid #7f22fe;
+  background-color: white;
+  color: #7f22fe;
+}
+.img-2 {
+  border-radius: 15px;
+  transition: 0.5s;
+}
+.img-2:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+.b2 {
+  color: #7f22fe;
+  background-color: white;
+  border: 2px solid #7f22fe;
+  border-radius: 30px;
+  transition: 0.1s;
+}
+.b2:hover {
+  background-color: #7f22fe;
+  border: none;
+  color: white;
+}
+footer {
+  background-color: #101828;
+  color: white;
+}
+.d-19,
+.d-20,
+.d-21,
+.d-22 {
+  background-color: #1e2939;
+  color: white;
+  font-size: 20px;
+  border-radius: 8px;
+  padding: 5px 10px;
+  transition: 0.5s;
+}
+.d-19:hover {
+  background-color: #0e39c9;
+}
+.d-20:hover {
+  background-color: #1877f2;
+}
+.d-21:hover {
+  background-color: rgb(218, 27, 90);
+}
+.d-22:hover {
+  background-color: #b60808;
+}
+.d-23 {
+  background-color: #7f22fe;
+  border-radius: 8px;
+  padding: 5px 10px;
+}
